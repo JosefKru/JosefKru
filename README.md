@@ -1,19 +1,19 @@
-![Иван Алякин — Frontend Developer](./assets/profile.svg)
+![Иван Алякин — Fullstack Developer](./assets/profile.svg)
 
 **[Портфолио ↗](https://alyakin.vercel.app)**　·　[Резюме (PDF)](https://alyakin.vercel.app/CV.pdf)　·　[Telegram](https://t.me/josefk_ru)　·　[josefkaru@gmail.com](mailto:josefkaru@gmail.com)
 
-Разрабатываю интерфейсы для бизнеса на **React** и **TypeScript**. Работал над автоматизацией ценообразования и интерфейсом СберБизнеса для корпоративных клиентов.
+Разрабатываю веб-приложения и Telegram Mini Apps. Пишу интерфейсы на **React и Next.js**, серверную часть — на **Node.js и Express**.
 
-В больших приложениях занимаюсь архитектурой микрофронтендов. Для интерактивных инсталляций использую **Three.js** и **Framer Motion**.
+Работал над интерфейсом СберБизнеса для корпоративных клиентов и платформой автоматизации ценообразования. В больших приложениях занимаюсь архитектурой микрофронтендов.
 
 ### Основной стек
 
-![TypeScript, React, Next.js, Redux Toolkit, Vite, Three.js](https://skillicons.dev/icons?i=ts,react,nextjs,redux,vite,threejs)
+![TypeScript, React, Next.js, Node.js, Express, SQLite](https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,express,sqlite)
 
-**Данные и состояние**　`Redux Toolkit` `RTK Query` `Zustand`  
-**Компоненты и стили**　`Storybook` `Tailwind CSS` `Sass`  
-**Сборка и архитектура**　`Vite` `Webpack` `Module Federation`  
-**Тестирование**　`Jest` `React Testing Library`
+**Frontend**　`TypeScript` `React` `Next.js` `Redux Toolkit` `RTK Query`  
+**Backend**　`Node.js` `Express` `SQLite`  
+**Сборка и деплой**　`Vite` `Webpack` `Module Federation` `Nginx`  
+**Тестирование**　`Jest` `React Testing Library` `Storybook`
 
 ### Codewars
 
