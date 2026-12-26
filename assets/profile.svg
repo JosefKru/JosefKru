@@ -8,7 +8,7 @@
 <rect width="900" height="190" rx="18" fill="url(#bg)"/>
 <rect x="486" width="405" height="190" fill="url(#dots)"/>
 <g font-family="Segoe UI,Arial,sans-serif">
-  <text x="43" y="89" font-size="54" font-weight="700" fill="#f3f7ff">Иван Алякин</text>
+  <text x="43" y="89" font-size="54" font-weight="700" fill="#f3f7ff">Иван<tspan dx="20" font-size="33" font-weight="400" fill="#abbcff">@JosefKru</tspan></text>
   <text x="46" y="137" font-size="26" letter-spacing="1" fill="#8cdfff">Fullstack Developer</text>
 </g>
 <g transform="translate(711 95)" stroke-width="2">
