@@ -9,7 +9,7 @@
 <rect x="486" width="405" height="190" fill="url(#dots)"/>
 <g font-family="Segoe UI,Arial,sans-serif">
   <text x="43" y="89" font-size="54" font-weight="700" fill="#f3f7ff">Иван Алякин</text>
-  <text x="46" y="137" font-size="26" letter-spacing="1" fill="#8cdfff">Frontend Developer</text>
+  <text x="46" y="137" font-size="26" letter-spacing="1" fill="#8cdfff">Fullstack Developer</text>
 </g>
 <g transform="translate(711 95)" stroke-width="2">
   <use xlink:href="#tile" y="30" fill="#383179" stroke="#9987ff"/>
