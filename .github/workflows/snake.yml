@@ -1,0 +1,43 @@
+name: Contribution snake
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/snake.yml']
+
+permissions:
+  contents: write
+
+concurrency: profile-snake
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#79e5ff&color_dots=#202942,#344e93,#486ce1,#8063eb,#bf91ff
+            dist/snake-light.svg?color_snake=#4426bd&color_dots=#e9edfc,#b8d7ff,#7ea8fa,#7567ea,#5731ba
+      - name: Publish SVG files
+        working-directory: dist
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test -s snake.svg && test -s snake-light.svg || exit 1
+          git init -b profile-snake
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.extraheader
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          if git ls-remote --exit-code origin refs/heads/profile-snake; then
+            git fetch --depth=1 origin profile-snake
+            git reset --mixed FETCH_HEAD
+          fi
+          git add snake.svg snake-light.svg
+          git diff --cached --quiet && exit 0
+          git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Refresh contribution calendar"
+          git push origin HEAD:profile-snake
